@@ -17,6 +17,7 @@ STATUS_ORDER = (
     Status.skipped,
     Status.undefined,
     Status.untested,
+    Status.error,
 )
 
 
@@ -75,6 +76,7 @@ class TestrailReporter(Reporter):
         u"undefined": STATUS_UNTESTED,
         u"executing": STATUS_UNTESTED,
         u"untested": STATUS_UNTESTED,
+        u"error": STATUS_FAILED,
     }
 
     def __init__(self, branch_name):
